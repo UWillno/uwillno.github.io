@@ -5,6 +5,13 @@
         <link>https://uwillno.com</link>
         <description>UWillno's Blog</description>
         <item>
+            <title>背景增强：交互视差、手势性能优化……</title>
+            <link>https://uwillno.com/blog/parallaxbg</link>
+            <pubDate>Wed, 09 Dec 2026 08:44:44 GMT</pubDate>
+            <category>变更</category>
+            <description>本文记录了作者在开发 Spine 2D 背景增强功能时的技术探索与优化过程。文章首先对比了旋转加位移与 Matrix4x4 矩阵变换在实现视差效果上的差异，指出后者在处理 Y 轴旋转时透视关系存在异常。随后探讨了利用 PerspectiveCamera 结合着色器进行 3D 背景渲染的可行性及性能开销问题。此外，作者还分析了将手势追踪逻辑从 C++ 事件过滤器迁移至 QML PointHandler 以提升事件处理效率的尝试，并分享了针对 Spine 控件在维护性与切换机制上的优化方案，同时提及了 WebGPU RHI 后端的实现预期。</description>
+        </item>
+        <item>
             <title>喜欢、需求、意义</title>
             <link>https://uwillno.com/blog/nanyy</link>
             <pubDate>Mon, 07 Dec 2026 11:40:44 GMT</pubDate>
