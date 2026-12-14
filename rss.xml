@@ -5,6 +5,13 @@
         <link>https://uwillno.com</link>
         <description>UWillno's Blog</description>
         <item>
+            <title>Qt/C++ 博客 UW4.5++：渲染 Live2D、加密域/防剧透域调整、AST序列化增强……</title>
+            <link>https://uwillno.com/blog/uw4.5++</link>
+            <pubDate>Mon, 14 Dec 2026 09:50:44 GMT</pubDate>
+            <category>变更</category>
+            <description>本文介绍了 Qt/C++ 博客 UW4.5++ 版本的多项更新：通过引入开源的 PurismCore 实现 Live2D 渲染以支持跨平台动态背景；优化了防剧透域与加密域的交互逻辑，解决触摸选择冲突及折叠体验问题；增强 AST 序列化功能，支持自动转换 AES 密钥并移除敏感信息。此外，版本还包含背景视差、手势性能优化等改进，并探讨了将 Qt/C++ 模块现代化以简化 QML 类型注册的可行性。</description>
+        </item>
+        <item>
             <title>背景增强：交互视差、手势性能优化……</title>
             <link>https://uwillno.com/blog/parallaxbg</link>
             <pubDate>Wed, 09 Dec 2026 08:44:44 GMT</pubDate>
