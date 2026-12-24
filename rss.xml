@@ -12,6 +12,13 @@
             <description>本文记录了 Qt/C++ 博客在 UW4.6 版本的架构调整与功能变更。作者因编译时间延长及维护成本增加，决定放弃复杂的模块化重构并回归旧分支写法，同时保留了现代化代码以利于静态分析。文章还介绍了通过声明式宏避免手动注册 QML 类型的简便做法，以及使用 sourcegroup 管理源文件的方法。此外，版本移除了翻译系统、不再支持运行时主题切换，并削减了大量动画效果以提升调试体验，整体侧重于简化架构与维护流程。</description>
         </item>
         <item>
+            <title>Qt 劝退指南</title>
+            <link>https://uwillno.com/blog/qt-discouragement-guide</link>
+            <pubDate>Thu, 17 Dec 2026 08:04:44 GMT</pubDate>
+            <category>杂谈</category>
+            <description>作者基于四年多使用 Qt 开发服务器、Android 及 WebAssembly 项目的经验，劝退求职者与初学者。文章指出 Qt 在 Android 端需频繁处理 JNI 调用与架构适配，WebAssembly 端面临大体积二进制与前端知识门槛；同时强调其 C++ 包管理复杂、跨平台 Bug 修复周期长且严重。针对性能优势，作者认为语言对比无意义，中间层开销及系统 API 调用成本可能抵消编译型语言红利。最后指出在 AI 辅助编程时代，Qt 庞大的生态文档缺失与复杂度将增加开发成本，不建议用于就业或从零开发特定平台软件。</description>
+        </item>
+        <item>
             <title>Qt/C++ 博客 UW4.5++：渲染 Live2D、加密域/防剧透域调整、AST序列化增强……</title>
             <link>https://uwillno.com/blog/uw4.5++</link>
             <pubDate>Mon, 14 Dec 2026 09:50:44 GMT</pubDate>
