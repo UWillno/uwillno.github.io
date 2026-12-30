@@ -5,6 +5,13 @@
         <link>https://uwillno.com</link>
         <description>UWillno's Blog</description>
         <item>
+            <title>QML水印相机安卓版照片预览性能优化</title>
+            <link>https://uwillno.com/blog/QML水印相机安卓版照片预览性能优化</link>
+            <pubDate>Wed, 30 Dec 2026 01:44:44 GMT</pubDate>
+            <category>技术</category>
+            <description>针对 QML 水印相机安卓版照片预览变慢问题，作者分析了原有同步扫描导致阻塞及线程处理不当引发 ANR 的原因。最终放弃持久化方案，转而优化算法：引入迭代器与最小堆机制，限制加载数量并采用 C++ 抽象模型处理文件列表。测试表明，设置加载上限为 100 时，扫描速度显著快于过渡动画，实现了无感知的流畅预览体验。</description>
+        </item>
+        <item>
             <title>Qt/C++ 博客 UW4.6</title>
             <link>https://uwillno.com/blog/uw4.6</link>
             <pubDate>Tue, 22 Dec 2026 08:47:44 GMT</pubDate>
